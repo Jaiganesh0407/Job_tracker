@@ -4,17 +4,7 @@ A full-stack web app for tracking job applications through a hiring pipeline: **
 
 Job seekers often juggle dozens of applications across emails, spreadsheets and bookmarks. Job Tracker keeps every application, its status, the job link and your notes in one place, with search, filtering and live status counts.
 
-**Demo:** _add your demo video / GitHub link here_
-
-## Screenshots
-
-| Dashboard | Validation errors |
-|---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Validation](docs/screenshots/validation.png) |
-
-| MongoDB Atlas data | API tests passing |
-|---|---|
-| ![Atlas](docs/screenshots/atlas.png) | ![Tests](docs/screenshots/tests.png) |
+GitHub link : https://github.com/Jaiganesh0407/Job_tracker
 
 ## Features
 
